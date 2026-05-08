@@ -11,8 +11,8 @@ janela = ctk.CTk()
 janela.geometry('600x500')
 janela.title('Downloader Youtube')
 
-# # icone da janela
-# janela.iconbitmap('icone.ico')
+# icone da janela
+janela.iconbitmap('icone.ico')
 
 # função para barra de progresso
 def progresso(stream, chunk, bytes_remaining):
